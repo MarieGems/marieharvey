@@ -20,6 +20,7 @@
 
 ## Random Thoughts posts
 
+- [Why a Shopify Error Said Retry When It Already Worked](https://marieharvey.com/shopify-retry-error-already-worked.html): A Shopify bulk media update said "upstream_error, retryable" on 12 products, but the change had already applied. Here is the rule I set after that day.
 - [Why My Hoodie Design Art Kept Getting Cut Off at the Top](https://marieharvey.com/why-my-hoodie-design-art-was-cut-off.html): Five hoodies at Marie Gems printed with clipped art because a T-shirt's print area setting was reused on a hoodie's different shape. Here is the real fix.
 - [DTF Supplies I Have Not Covered Yet: Adhesive and Tape](https://marieharvey.com/dtf-supplies-adhesive-and-tape.html): DTF hot melt adhesive powder and heat press tape from my Benable list, the two supplies an earlier post about the printer and the press did not get to yet.
 - [A Fall Candle, Runner, and Pillow Covers I Have Not Shown](https://marieharvey.com/fall-candle-runner-and-pillow-covers.html): A fall candle, a 120 inch table runner, and plaid pillow covers from my Amazon list, three real items that have not made it into my other fall decor posts yet.
